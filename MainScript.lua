@@ -5,7 +5,7 @@ if getgenv then
 	getgenv()._XenoLoaderRunning = true
 end
 
--- Wklej bezpośredni link RAW do Module_Draw.lua (np. z GitHuba)
+
 local DRAW_MODULE_URL = ""
 
 local Config = loadstring([==[
